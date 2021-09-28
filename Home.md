@@ -31,5 +31,6 @@ Most of this week was spent working on code for the summary plot. The plot below
 
 Also made a few plots using AIA, HMI and GOES XRS data to show the change in activity before and after a period of significant solar activity. This code was mostly derived from SunPy sample code. The following is an example of the plots for a specific day (28-08-2021):
 
-![](https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%202/solar_monitor_goes.png)
+/Users/thomas/SS Research Project/week 2/solar_monitor_goes.png
+
 ![](https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%202/solar_monitor.png)
