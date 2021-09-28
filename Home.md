@@ -25,11 +25,12 @@ The first few days were spent reading through papers and going through SunPy exa
 
 ## Overview of Week 2
 
-Most of this week was spent working on code for the summary plot. The plot below takes data from SWAVES, GOES, STIX, I-LOFAR and WIND WAVES, but other instruments such as CALISTO, EOVSA etc. can also be added. I ran into a few issues that took longer than expected to fix (mainly normalising the spectrograms). Also, the plot is still a bit rough around the edges (overlapping frequencies, titles, legends, etc.)
+Most of this week was spent working on code for the summary plot. The plot below takes data from SWAVES, GOES, STIX, I-LOFAR and WIND WAVES, but other instruments such as CALISTO, EOVSA etc. can also be added. I ran into a few issues that took longer than expected to fix (mainly normalising the spectrograms). 
 
-![](https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%202/sum_plt.png)
+![](https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%202/images/sum_plt.png)
 
-Also made a few plots using AIA, HMI and GOES XRS data to show the change in activity before and after a period of significant solar activity. This code was mostly derived from SunPy sample code. The following is an example of the plots for a specific day (28-08-2021):
+Also made a few plots using AIA, HMI and GOES XRS data to show the change in activity before and after a period of significant solar activity. This code was mostly derived from SunPy sample code. The following is a plot of GOES XRS data over a 14 day period:
 
+![](https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%202/images/solar_monitor_goes.png)
 
-![](https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%202/solar_monitor.png)
+![](https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%202/images/solar_monitor.png)
