@@ -31,13 +31,13 @@ Most of this week was spent working on code for the summary plot. The plot below
 
 Also made a few plots using AIA, HMI and GOES XRS data to show the change in activity before and after a period of significant solar activity. This code was mostly derived from SunPy sample code. The following is a plot of GOES XRS data over a 14 day period:
 
-<img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%202/images/solar_monitor_goes.png" alt="drawing" width="600"/> <img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%202/images/solar_monitor.png" width="600"/>
+<img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%202/images/solar_monitor_goes.png" alt="drawing" width="500"/> <img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%202/images/solar_monitor.png" width="500"/>
 
 ## Week 3
 
 I was not very productive for the first half of this week due to a family bereavement and spent a lot of time travelling. I used the time I had to work on the summary plot code and my project report. In order to get the summary plots for multiple days, I added code which takes a start and end date and returns a list of days where there were co-observations between the instruments. I then generated summary plots for (almost) every day with co-observations between the instruments since June 2020. An issue that arose a couple of times was multiple I-LOFAR .dat files for a single day with different start times. There were also only a few days which light curve data from STIX was available on the same day as I-LOFAR observations in 2020 between June and November. Examples of some of the plots generated are shown below and a .pdf of the complete list of summary plots generated can be found in the week 3 folder, along with the code.
 
-<img src="https://github.com/longt99/SS-Research-Project/blob/main/week%203/plots/sp_2020-11-17.png" alt="drawing" width="600"/> <img src="https://github.com/longt99/SS-Research-Project/blob/main/week%203/plots/sp_2021-03-09.png" alt="drawing" width="600"/> <img src="https://github.com/longt99/SS-Research-Project/blob/main/week%203/plots/sp_2021-06-09.png" alt="drawing" width="600"/> <img src="https://github.com/longt99/SS-Research-Project/blob/main/week%203/plots/sp_2021-09-14.png" alt="drawing" width="600"/>
+<img src="https://github.com/longt99/SS-Research-Project/blob/main/week%203/plots/sp_2020-11-17.png" alt="drawing" width="500"/> <img src="https://github.com/longt99/SS-Research-Project/blob/main/week%203/plots/sp_2021-03-09.png" alt="drawing" width="500"/> <img src="https://github.com/longt99/SS-Research-Project/blob/main/week%203/plots/sp_2021-06-09.png" alt="drawing" width="500"/> <img src="https://github.com/longt99/SS-Research-Project/blob/main/week%203/plots/sp_2021-09-14.png" alt="drawing" width="500"/>
 
 
 
