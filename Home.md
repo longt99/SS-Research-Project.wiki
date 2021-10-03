@@ -1,6 +1,6 @@
 # SS-Research-Project
 
-## Overview of Week 1
+## Week 1
 
 The first few days were spent reading through papers and going through SunPy examples. After meeting on Wednesday, got STIXpy working and started going through the material provided by Brendan. Spent a good bit of time on Wed/Thur going through the SWW Tutorials. Then, using both Brendan's code and code from tutorials, started to make some (rough) plots of data from a few different instruments for a specific day (07-09-2021):
 
@@ -23,7 +23,7 @@ The first few days were spent reading through papers and going through SunPy exa
 
 ![](https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%201/summary_plot.png)
 
-## Overview of Week 2
+## Week 2
 
 Most of this week was spent working on code for the summary plot. The plot below takes data from SWAVES, GOES, STIX, I-LOFAR and WIND WAVES, but other instruments such as CALISTO, EOVSA etc. can also be added. I ran into a few issues that took longer than expected to fix (mainly normalising the spectrograms). 
 
@@ -34,3 +34,9 @@ Also made a few plots using AIA, HMI and GOES XRS data to show the change in act
 ![](https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%202/images/solar_monitor_goes.png)
 
 ![](https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%202/images/solar_monitor.png)
+
+## Week 3
+
+
+![]/Users/thomas/SS Research Project/week 3/plots/waves/2021/sp_2021-06-09.png
+
