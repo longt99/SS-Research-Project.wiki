@@ -68,7 +68,7 @@ Continuing on from the work I was doing last week, I have identified ~20 events 
 
 <img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%206/images/rough_plot.png" alt="drawing" width="500"/><img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%206/images/cts_vs_energy.png" alt="drawing" width="500"/>
 
-Also, there’s a nice event from 12-OCT with good I-LOFAR data that I plan on using as the case study event for the report. The STIX science data is not yet available but once it is I can study the hard x-ray data in more detail. I’ve done some surface level analysis on such as correcting the time difference, making AIA and HMI maps of the event and also approximated the electron speed which was ~ 0.39c.
+Also, there’s a nice event from 12-OCT with good I-LOFAR data that I plan on using as the case study event for the report. The STIX science data is not yet available but once it is I can study the hard x-ray data in more detail. I’ve done some surface level analysis such as correcting the time difference, making AIA and HMI maps of the event and also approximated the electron speed which was ~ 0.39c.
 
 <img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%206/images/corrected_2021-10-12.png" alt="drawing" width="500"/><img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%206/images/solar_monitor_10-12.png" alt="drawing" width="500"/><img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%206/images/zoomed_aia_10-12.png" alt="drawing" width="300"/>
 
