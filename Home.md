@@ -61,3 +61,14 @@ I spent some time focusing on how to determine electron speeds, density and loca
 In addition, I have started to picked out potentially interesting events from the other summary plot set (plots for each day in 2021). For these events that don’t have I-LOFAR observations, CALLISTO data is being used. The following is an example of events that occurred on 23-MAY-2021 and 28-JUN-2021 with (a) WIND/WAVES, (b) CALLISTO (Glasgow), (c) GOES, (d) STIX.
 
 <img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%205/images/sp_2021-05-23.png" alt="drawing" width="500"/><img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%205/images/sp2_2021-06-28.png" alt="drawing" width="500"/>
+
+## Week 6
+
+Continuing on from the work I was doing last week, I have identified ~20 events so far which seem to be suitable with CALLISTO being used as a substitute for I-LOFAR data. For each event, the drift velocity is being approximated from radio data using the Newkirk model, and plots of counts/keV/s vs energy from STIX science data are being generated. The slope obtained from a fit to the data is to be used in a plot of the slope vs the drift velocity for all the events in order to see if a relationship exists. Below is a first attempt at this with only 7 events. There's also an example of the counts/keV/s vs energy plot from an event on 23-MAY. I am in the process of carrying out this analysis for the remainder of the events.
+
+<img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%206/images/rough_plot.png" alt="drawing" width="500"/><img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%206/images/cts_vs_energy.png" alt="drawing" width="500"/>
+
+Also, there’s a nice event from 12-OCT with good I-LOFAR data that I plan on using as the case study event for the report. The STIX science data is not yet available but once it is I can study the hard x-ray data in more detail. I’ve done some surface level analysis on such as correcting the time difference, making AIA and HMI maps of the event and also approximated the electron speed which was ~ 0.39c.
+
+<img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%206/images/corrected_2021-10-12.png" alt="drawing" width="500"/><img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%206/images/solar_monitor_10-12.png" alt="drawing" width="500"/><img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%206/images/zoomed_aia_10-12.png" alt="drawing" width="300"/>
+
