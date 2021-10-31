@@ -72,3 +72,17 @@ Also, there’s a nice event from 12-OCT with good I-LOFAR data that I plan on u
 
 <img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%206/images/corrected_2021-10-12.png" alt="drawing" width="500"/><img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%206/images/solar_monitor_10-12.png" alt="drawing" width="500"/><img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%206/images/zoomed_aia_10-12.png" alt="drawing" width="300"/>
 
+## Week 7
+
+I have determined the drift velocity approximations and spectral indices for 14 events. The drift velocities for these events were all approximated from either I-LOFAR or CALLISTO data. The following is an example of the plots generated for each event. I am currently waiting on STIX science science data for another four events.
+
+<img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%207/images/2021-05-22_15%3A00.png" alt="drawing" width="500"/>
+<img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%207/images/spectrum_2021-05-22_15:13.png" alt="drawing" width="500"/>
+
+I have used three different density models to approximate the drift velocities; the Newkirk, Mann and Saito models. An inversely proportional relationship between the spectral index and drift velocity is observed in all three cases, as expected.
+
+<img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%207/images/sp_in_vs_v.png" alt="drawing" width="500"/>
+
+I am also trying to see if any of the bursts have some sort of periodic particle acceleration. I am doing this by comparing plots of radio time series with the derivative of GOES SXR data, but I’m not having much luck so far. Here is an example of the type of plot I’m using to try and identify this.
+
+<img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%207/images/radio_timeseries_2021-05-22_15:00.png" alt="drawing" width="500"/>
