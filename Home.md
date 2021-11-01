@@ -74,7 +74,7 @@ Also, there’s a nice event from 12-OCT with good I-LOFAR data that I plan on u
 
 ## Week 7
 
-I have determined the drift velocity approximations and spectral indices for 15 events. The drift velocities for these events were all approximated from either I-LOFAR or CALLISTO data. The following is an example of the plots generated for each event. I am currently waiting on STIX science science data for another four events.
+I have approximated the drift velocities and spectral indices for 15 events. The drift velocities for these events were all approximated from either I-LOFAR or CALLISTO data. The following is an example of the plots generated for each event. I am currently waiting on STIX science science data for another four events.
 
 <img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%207/images/2021-05-22_15%3A00.png" alt="drawing" width="500"/>
 <img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%207/images/spectrum_2021-05-22_15:13.png" alt="drawing" width="500"/>
