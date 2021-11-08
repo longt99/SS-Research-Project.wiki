@@ -86,3 +86,15 @@ I have used three different density models to approximate the drift velocities; 
 I am also trying to see if any of the bursts have some sort of periodic particle acceleration. I am doing this by comparing plots of radio time series with the derivative of GOES SXR data, but I’m not having much luck so far. Here is an example of the type of plot I’m using to try and identify this.
 
 <img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%207/images/radio_timeseries_2021-05-22_15:00.png" alt="drawing" width="500"/>
+
+## Week 8
+
+Spent a good bit of the week working on the report and was also quite busy with postgrad applications. I worked on plots for each event that contain dynamic radio spectra, radio time series, GOES with the GOES x-ray derivative and STIX. I had to go back to make sure the time at which the count spectra were taken aligned up with the burst used for the speed approximation, which took me a good while to do. I’ve added a vertical line representing this time on the plots. 
+
+<img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%208/images/summary_plot_2021-08-28_04%3A14.png" alt="drawing" width="500"/>
+
+Some of the radio bursts don’t seem to align up exactly with the onset of x-ray emission, which could be an issue. However, after adjusting the time alignments, the relationship plot still shows the same inversely proportional relationship with relatively good correlation, just slightly shifted to lower spectral indices. This is because, in general, the count spectra were initially being generated at slightly later times than the drift velocity approximations because I was choosing the time index associated with the maximum summed counts over all the energy channels, as opposed to the onset of the radio emission. The correlation coefficients for the Newkirk, Mann and Saito models are approx 0.976, 0.971 and 0.964, respectively. I’ve added the Spectral Index vs. Drift Velocity plots for each model below, excluding error bars here for the sake of clarity.
+
+<img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%208/images/i_vs_v_newkirk.png" alt="drawing" width="500"/>
+<img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%208/images/i_vs_v_mann.png" alt="drawing" width="500"/>
+<img src="https://raw.githubusercontent.com/longt99/SS-Research-Project/main/week%208/images/i_vs_v_saito.png" alt="drawing" width="500"/>
